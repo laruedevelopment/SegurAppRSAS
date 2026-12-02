@@ -1,0 +1,1 @@
+function e(e){return{tabIndex:0,onClick:e,onKeyDown:t=>{(t.key===`Enter`||t.key===` `)&&(t.preventDefault(),e())}}}var t=`px-2 py-1.5 text-[11px] font-bold whitespace-nowrap text-ink-soft`,n=`px-2 py-1.5 whitespace-nowrap`;export{t as n,e as r,n as t};
