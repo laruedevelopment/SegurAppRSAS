@@ -35,7 +35,7 @@ const RESOURCES = {"main.dart.js": "07907246096df7e8ce633e78840bf092",
 "icons/Icon-maskable-512.png": "0a6c325da8dd1bb3d84b9407b6a0238a",
 "icons/Icon-192.png": "373a0678fb0bdfc6e1f71e98ef6c4978",
 "icons/Icon-512.png": "0a6c325da8dd1bb3d84b9407b6a0238a",
-"flutter_bootstrap.js": "faface9325c956cf46195e78d69ff4cf",
+"flutter_bootstrap.js": "1f4f6aa46dd518e8906595ed71b65ec4",
 "manifest.json": "3fa6e74216f78bff4328dac46d34ebfd"};
 // The application shell files that are downloaded before a service worker can
 // start.
